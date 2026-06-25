@@ -1,4 +1,4 @@
-# ALL.TECH Bulk User Import
+# Bulk User Import
 
 A simple, secure WordPress plugin to bulk import users as **WooCommerce Customers** from a CSV file.
 
