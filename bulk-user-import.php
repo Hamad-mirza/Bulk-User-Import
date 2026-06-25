@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Bulk User Import
- * Plugin URI:  https://teqai.com
+ * Plugin URI:  https://github.com/Hamad-mirza/Bulk-User-Import
  * Description: Bulk import users as WooCommerce Customers from a CSV file (username, email, password, first name, last name).
  * Version:     1.0.0
  * Author:      Muhammad Hamad
