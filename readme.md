@@ -57,3 +57,5 @@ You can download a ready-to-edit sample CSV from the plugin's admin page.
 ## Changelog
 
 **1.0.0** — Initial release.
+
+https://mrhammad.com/custom-woocommerce-plugin-developer/
