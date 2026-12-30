@@ -58,4 +58,4 @@ You can download a ready-to-edit sample CSV from the plugin's admin page.
 
 **1.0.0** — Initial release.
 
-https://mrhammad.com/custom-woocommerce-plugin-developer/
+**Muhammad Hamad** — [mrhammad.com](https://mrhammad.com) · Developed at [Innovatek Solutions](https://innovateksol.com)
